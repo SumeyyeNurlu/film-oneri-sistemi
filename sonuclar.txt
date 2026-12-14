@@ -1,0 +1,30 @@
+
+=== 1-2. Veri ve fayda matrisi (slayt 8, 15-17) ===
+Veri: 943 kullanıcı × 1682 film, 100000 puan
+Matrisin dolu kısmı: %6.3  (boş: %93.7)
+Eğitim: 80000 puan, test: 20000 puan (test modele gösterilmez)
+
+=== 3-4. Modeller (k = 30) ===
+Model                               RMSE     MAE   Süre (sn)
+Kullanıcı ortalaması (temel)       1.043   0.834         0.0
+Kullanıcı-kullanıcı CF             0.939   0.732         2.8
+Ürün-ürün CF                       0.969   0.766         3.7
+
+=== 5. Hipotez testi (slayt 50-51: ürün-ürün daha mı iyi?) ===
+3 karşılaştırma → Bonferroni eşiği: 0.05 / 3 = 0.0167
+Ürün-ürün CF vs Kullanıcı-kullanıcı CF: t = 9.26, p = 2e-20 → ANLAMLI fark (daha iyi: Kullanıcı-kullanıcı CF)
+Ürün-ürün CF vs Kullanıcı ortalaması (temel): t = -34.18, p = 4.6e-256 → ANLAMLI fark (daha iyi: Ürün-ürün CF)
+Kullanıcı-kullanıcı CF vs Kullanıcı ortalaması (temel): t = -28.42, p = 1.2e-177 → ANLAMLI fark (daha iyi: Kullanıcı-kullanıcı CF)
+
+=== 6. Kullanıcı 1 için öneriler (ürün-ürün CF) ===
+En sevdiği filmler: Brazil (1985), Toy Story (1995), Three Colors: Red (1994), Godfather, The (1972), Breaking the Waves (1996)
+  4.52 ★  City of Industry (1997)
+  4.45 ★  Some Folks Call It a Sling Blade (1993)
+  4.43 ★  In the Name of the Father (1993)
+  4.42 ★  Leaving Las Vegas (1995)
+  4.39 ★  City of Lost Children, The (1995)
+  4.38 ★  Basquiat (1996)
+  4.37 ★  Inspector General, The (1949)
+  4.36 ★  Casablanca (1942)
+  4.35 ★  Walkabout (1971)
+  4.34 ★  Big Sleep, The (1946)
