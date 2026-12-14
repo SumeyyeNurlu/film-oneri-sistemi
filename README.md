@@ -1,6 +1,6 @@
 # MovieLens ile Film Öneri Sistemi
 
-**Büyük Veri Analitiği · Dönem Projesi** · Sümeyye Nurlu · G231210053
+**Büyük Veri  · Dönem Projesi** · Sümeyye Nurlu · G231210053
 
 ## 1. Amaç
 Derste işlenen öneri sistemleri yöntemlerini (Ders 11, *Recommender Systems Part 1*) gerçek bir veri setinde uygulamak:
